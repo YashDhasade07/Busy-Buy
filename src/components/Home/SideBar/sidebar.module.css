@@ -1,0 +1,27 @@
+.filter_card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ddddfc;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.filter_card h3{
+    margin: 10px;
+}
+
+.sidebar{
+    position: fixed;
+    top: 70px;
+    left: 0px;   
+    height: 100%;
+    display: flex;
+    align-items: center;
+    margin: 0 10px;
+}
+
+.input{
+    margin-right: 5px;
+}

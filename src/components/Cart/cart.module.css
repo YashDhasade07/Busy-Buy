@@ -1,0 +1,101 @@
+.sidebar{
+    position: fixed;
+    top: 70px;
+    left: 0px;   
+    height: 100%;
+    display: flex;
+    align-items: center;
+    margin: 0 10px;
+}
+
+.total_card {
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ddddfc;
+    padding: 20px;
+    border-radius: 10px;    
+}
+
+.total_card button{
+    display: block;
+    padding: 6px 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #7064E5;
+    color: white;
+    margin: 10px auto;
+}
+
+.product_container {
+    display: grid;
+    margin-left: 250px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 1200px;
+    margin-top: 20px;
+}
+
+.product_card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 320px;
+    width: 210px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    background-color: white;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.product_card img {
+    width: 150px;
+    height: 150px;
+    object-fit: fill;
+    object-position: center;
+}
+
+.product_card h1 {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.product_card p {
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.quantity{
+    display: flex;
+    align-items: center;
+}
+
+.quantity button{
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    /* padding: 6px 9px; */
+    height: 30px;
+    width: 30px;
+    margin: 5px;
+    font-size: 700;
+
+}
+
+.remove {
+    display: block;
+    margin: 10px;
+    padding: 6px 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #7064E5;
+    color: white;
+    display: block;
+    margin: 0 auto;
+}
